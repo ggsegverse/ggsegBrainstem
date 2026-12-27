@@ -44,6 +44,14 @@ Brainstem connectivity in human consciousness. *bioRxiv*.
 ([doi:10.1101/2023.07.13.548265](https://doi.org/10.1101/2023.07.13.548265)
 )
 
+## See also
+
+Other ggseg_atlases:
+[`levinson_bari()`](https://ggsegverse.github.io/ggsegBrainstem/reference/levinson_bari.md)
+
+Other subcortical_atlases:
+[`levinson_bari()`](https://ggsegverse.github.io/ggsegBrainstem/reference/levinson_bari.md)
+
 ## Examples
 
 ``` r

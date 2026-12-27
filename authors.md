@@ -11,13 +11,13 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegBrainstem/blob/main/DESCRIPTION)
 
 Mowinckel A (2026). *ggsegBrainstem: Brainstem Nuclei Atlases for the
-ggsegverse*. R package version 0.0.0.9000,
+ggsegverse*. R package version 0.0.0.9001,
 <https://ggsegverse.github.io/ggsegBrainstem/>.
 
     @Manual{,
       title = {ggsegBrainstem: Brainstem Nuclei Atlases for the ggsegverse},
       author = {Athanasia M. Mowinckel},
       year = {2026},
-      note = {R package version 0.0.0.9000},
+      note = {R package version 0.0.0.9001},
       url = {https://ggsegverse.github.io/ggsegBrainstem/},
     }

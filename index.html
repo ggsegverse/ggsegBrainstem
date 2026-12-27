@@ -13,8 +13,8 @@
 <link href="deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="Brainstem Nuclei Atlases for the ggsegverse">
-<meta name="description" content="Open brainstem-nuclei atlases for the ggsegverse: the Harvard Ascending Arousal Network (Edlow and colleagues, version 2) and the Levinson-Bari limbic brainstem nuclei, as ggseg_atlas objects with 2D slab polygons and 3D meshes for use with ggseg and ggseg3d.">
-<meta property="og:description" content="Open brainstem-nuclei atlases for the ggsegverse: the Harvard Ascending Arousal Network (Edlow and colleagues, version 2) and the Levinson-Bari limbic brainstem nuclei, as ggseg_atlas objects with 2D slab polygons and 3D meshes for use with ggseg and ggseg3d.">
+<meta name="description" content="Open brainstem-nuclei atlases for the ggsegverse: the Harvard Ascending Arousal Network (Edlow and colleagues, version 2) and the Levinson-Bari limbic brainstem nuclei, as ggseg_atlas objects with 2D slab polygons and 3D meshes for use with ggseg and ggseg3d. The Levinson-Bari maps carry no licence statement at source and are redistributed with attribution only; contact their authors for terms of reuse.">
+<meta property="og:description" content="Open brainstem-nuclei atlases for the ggsegverse: the Harvard Ascending Arousal Network (Edlow and colleagues, version 2) and the Levinson-Bari limbic brainstem nuclei, as ggseg_atlas objects with 2D slab polygons and 3D meshes for use with ggseg and ggseg3d. The Levinson-Bari maps carry no licence statement at source and are redistributed with attribution only; contact their authors for terms of reuse.">
 <meta property="og:image" content="https://ggsegverse.github.io/ggsegBrainstem/logo.png">
 </head>
 <body>
@@ -27,7 +27,7 @@
 
     <a class="navbar-brand me-2" href="index.html">ggsegBrainstem</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.0.9000</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.0.9001</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -68,7 +68,7 @@
 
 <p>Brainstem nuclei atlases for the ggsegverse.</p>
 <p><code><a href="reference/aan.html">aan()</a></code> is the Harvard Ascending Arousal Network Atlas, version 2.0, by Edlow and Kinney: sixteen brainstem nuclei of the arousal network in MNI152 space. Four lie on the midline (dorsal raphe, median raphe, periaqueductal grey, ventral tegmental area) and six are paired (locus coeruleus, laterodorsal tegmental nucleus, mesencephalic reticular formation, parabrachial complex, pontis oralis, pedunculotegmental nucleus). Labels are the source abbreviations in lower case, prefixed <code>lh_</code>/<code>rh_</code> for the paired nuclei (<code>lh_lc</code>, <code>rh_ptg</code>) and bare for the midline ones (<code>dr</code>, <code>pag</code>), and the <code>display</code> column carries the spelled-out name. The colours are those of the published FreeSurfer colour table. The atlas data are distributed under <a href="https://creativecommons.org/publicdomain/zero/1.0/" class="external-link">CC0 1.0</a>.</p>
-<p>The Levinson-Bari limbic brainstem atlas is planned for the package once its licence is settled with the authors.</p>
+<p><code><a href="reference/levinson_bari.html">levinson_bari()</a></code> is the Levinson-Bari limbic brainstem atlas: five limbic nuclei segmented in over 200 HCP participants. Two lie on the midline (dorsal raphe nucleus, periaqueductal grey) and three are paired (locus coeruleus, nucleus tractus solitarius, ventral tegmental area). The probabilistic source maps are thresholded at 0.25 and each voxel takes the nucleus with the highest probability. <strong>These maps carry no licence statement at source.</strong> They are redistributed here with attribution to their authors, who should be contacted for terms of reuse. The authors publish no colour table either, so the colours of this atlas are generated for this package and are not theirs.</p>
 <div class="section level2">
 <h2 id="atlas-citation">Atlas Citation<a class="anchor" aria-label="anchor" href="#atlas-citation"></a>
 </h2>
@@ -77,6 +77,9 @@
 </blockquote>
 <blockquote>
 <p>Edlow BL, Olchanyi M, Freeman HJ, et al. (2023). “Sustaining wakefulness: Brainstem connectivity in human consciousness.” <em>bioRxiv</em>. DOI: <a href="https://doi.org/10.1101/2023.07.13.548265" class="external-link">10.1101/2023.07.13.548265</a></p>
+</blockquote>
+<blockquote>
+<p>Levinson S, Miller M, Iftekhar A, Justo M, Arriola D, Wei W, Hazany S, Avecillas-Chasin JM, Kuhn TP, Horn A, Bari AA (2023). “A structural connectivity atlas of limbic brainstem nuclei.” <em>Frontiers in Neuroimaging</em>, 1, 1009399. DOI: <a href="https://doi.org/10.3389/fnimg.2022.1009399" class="external-link">10.3389/fnimg.2022.1009399</a></p>
 </blockquote>
 <p>If you use this atlas in your work, please cite both the original atlas publication and the ggseg package:</p>
 <blockquote>
@@ -108,6 +111,9 @@
 <span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="fu"><a href="reference/aan.html">aan</a></span><span class="op">(</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <p><img src="reference/figures/README-plot-2d-1.png" style="width:100.0%"></p>
+<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="fu"><a href="reference/levinson_bari.html">levinson_bari</a></span><span class="op">(</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
+<p><img src="reference/figures/README-plot-2d-levinson-bari-1.png" style="width:100.0%"></p>
 </div>
 <div class="section level2">
 <h2 id="code-of-conduct">Code of Conduct<a class="anchor" aria-label="anchor" href="#code-of-conduct"></a>
