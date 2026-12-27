@@ -11,4 +11,5 @@
   published FreeSurfer colour table. The source is verified against the
   sha256 Dryad publishes whether it comes from Dryad or from the CANlab
   mirror.
-- Package scaffolded with `ggseg.extra::setup_atlas_repo()`
+- Package scaffolded with
+  [`ggseg.extra::setup_atlas_repo()`](https://ggsegverse.github.io/ggseg.extra/reference/setup_atlas_repo.html)
