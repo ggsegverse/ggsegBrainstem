@@ -26,8 +26,16 @@ spelled-out name. The colours are those of the published FreeSurfer
 colour table. The atlas data are distributed under [CC0
 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-The Levinson-Bari limbic brainstem atlas is planned for the package once
-its licence is settled with the authors.
+`levinson_bari()` is the Levinson-Bari limbic brainstem atlas: five
+limbic nuclei segmented in over 200 HCP participants. Two lie on the
+midline (dorsal raphe nucleus, periaqueductal grey) and three are paired
+(locus coeruleus, nucleus tractus solitarius, ventral tegmental area).
+The probabilistic source maps are thresholded at 0.25 and each voxel
+takes the nucleus with the highest probability. **These maps carry no
+licence statement at source.** They are redistributed here with
+attribution to their authors, who should be contacted for terms of
+reuse. The authors publish no colour table either, so the colours of
+this atlas are generated for this package and are not theirs.
 
 ## Atlas Citation
 
@@ -39,6 +47,12 @@ its licence is settled with the authors.
 > wakefulness: Brainstem connectivity in human consciousness.”
 > *bioRxiv*. DOI:
 > [10.1101/2023.07.13.548265](https://doi.org/10.1101/2023.07.13.548265)
+
+> Levinson S, Miller M, Iftekhar A, Justo M, Arriola D, Wei W, Hazany S,
+> Avecillas-Chasin JM, Kuhn TP, Horn A, Bari AA (2023). “A structural
+> connectivity atlas of limbic brainstem nuclei.” *Frontiers in
+> Neuroimaging*, 1, 1009399. DOI:
+> [10.3389/fnimg.2022.1009399](https://doi.org/10.3389/fnimg.2022.1009399)
 
 If you use this atlas in your work, please cite both the original atlas
 publication and the ggseg package:
@@ -79,6 +93,13 @@ plot(aan())
 ```
 
 <img src="man/figures/README-plot-2d-1.png" style="width:100.0%" />
+
+``` r
+plot(levinson_bari())
+```
+
+<img src="man/figures/README-plot-2d-levinson-bari-1.png"
+style="width:100.0%" />
 
 ## Code of Conduct
 

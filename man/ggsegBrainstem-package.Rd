@@ -6,22 +6,25 @@
 \alias{ggsegBrainstem-package}
 \title{ggsegBrainstem: Brainstem Nuclei Atlases for the ggsegverse}
 \description{
-Open brainstem-nuclei atlases for the ggsegverse: the Harvard Ascending Arousal Network (Edlow and colleagues, version 2) and the Levinson-Bari limbic brainstem nuclei, as 'ggseg_atlas' objects with 2D slab polygons and 3D meshes for use with 'ggseg' and 'ggseg3d'.
+\if{html}{\figure{logo.png}{options: style='float: right' alt='logo' width='120'}}
+
+Open brainstem-nuclei atlases for the ggsegverse: the Harvard Ascending Arousal Network (Edlow and colleagues, version 2) and the Levinson-Bari limbic brainstem nuclei, as 'ggseg_atlas' objects with 2D slab polygons and 3D meshes for use with 'ggseg' and 'ggseg3d'. The Levinson-Bari maps carry no licence statement at source and are redistributed with attribution only; contact their authors for terms of reuse.
 }
 \seealso{
 Useful links:
 \itemize{
+  \item \url{https://ggsegverse.github.io/ggsegBrainstem/}
   \item \url{https://github.com/ggsegverse/ggsegBrainstem}
   \item Report bugs at \url{https://github.com/ggsegverse/ggsegBrainstem/issues}
 }
 
 }
 \author{
-\strong{Maintainer}: Athanasia M. Mowinckel (\href{https://orcid.org/0000-0002-5756-0223}{ORCID})
+\strong{Maintainer}: Athanasia M. Mowinckel \email{a.m.mowinckel@psykologi.uio.no} (\href{https://orcid.org/0000-0002-5756-0223}{ORCID})
 
 Authors:
 \itemize{
-  \item Athanasia M. Mowinckel (\href{https://orcid.org/0000-0002-5756-0223}{ORCID})
+  \item Athanasia M. Mowinckel \email{a.m.mowinckel@psykologi.uio.no} (\href{https://orcid.org/0000-0002-5756-0223}{ORCID})
 }
 
 }

@@ -39,5 +39,12 @@ Edlow BL, Olchanyi M, Freeman HJ, et al. (2023). Sustaining wakefulness:
 Brainstem connectivity in human consciousness. \emph{bioRxiv}.
 (\doi{10.1101/2023.07.13.548265})
 }
+\seealso{
+Other ggseg_atlases:
+\code{\link[=levinson_bari]{levinson_bari()}}
+
+Other subcortical_atlases:
+\code{\link[=levinson_bari]{levinson_bari()}}
+}
 \concept{ggseg_atlases}
 \concept{subcortical_atlases}

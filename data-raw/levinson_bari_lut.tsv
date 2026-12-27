@@ -1,0 +1,9 @@
+id	label	name	hemi	nucleus
+1	drn	dorsal raphe nucleus	midline	drn
+2	pag	periaqueductal grey	midline	pag
+3	lh_lc	locus coeruleus (left)	left	lc
+4	rh_lc	locus coeruleus (right)	right	lc
+5	lh_nts	nucleus tractus solitarius (left)	left	nts
+6	rh_nts	nucleus tractus solitarius (right)	right	nts
+7	lh_vta	ventral tegmental area (left)	left	vta
+8	rh_vta	ventral tegmental area (right)	right	vta

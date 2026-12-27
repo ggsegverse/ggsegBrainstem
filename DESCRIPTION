@@ -1,6 +1,6 @@
 Package: ggsegBrainstem
 Title: Brainstem Nuclei Atlases for the ggsegverse
-Version: 0.0.0.9000
+Version: 0.0.0.9001
 Authors@R:
     person(given = "Athanasia M.",
            family = "Mowinckel",
@@ -10,7 +10,9 @@ Authors@R:
 Description: Open brainstem-nuclei atlases for the ggsegverse: the Harvard Ascending
     Arousal Network (Edlow and colleagues, version 2) and the Levinson-Bari
     limbic brainstem nuclei, as 'ggseg_atlas' objects with 2D slab polygons
-    and 3D meshes for use with 'ggseg' and 'ggseg3d'.
+    and 3D meshes for use with 'ggseg' and 'ggseg3d'. The Levinson-Bari maps
+    carry no licence statement at source and are redistributed with attribution
+    only; contact their authors for terms of reuse.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Depends:

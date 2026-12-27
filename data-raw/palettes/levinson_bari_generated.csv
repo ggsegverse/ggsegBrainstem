@@ -1,0 +1,9 @@
+# Generated for ggsegBrainstem, NOT the atlas authors' colours: Levinson et
+# al. (2023) publish no colour table with the limbic brainstem maps. Five
+# visually distinct hues, one per nucleus, shared by both sides.
+nucleus,R,G,B
+lc,67,99,216
+nts,245,130,49
+vta,60,180,75
+pag,230,25,75
+drn,145,30,180
