@@ -1,0 +1,17 @@
+id	label	name	hemi	dryad_id
+1	dr	dorsal raphe	midline	7201
+2	mnr	median raphe	midline	7202
+3	pag	periaqueductal grey	midline	7203
+4	vta	ventral tegmental area	midline	7204
+5	lh_lc	locus coeruleus (left)	left	7301
+6	rh_lc	locus coeruleus (right)	right	7401
+7	lh_ldtg	laterodorsal tegmental nucleus (left)	left	7302
+8	rh_ldtg	laterodorsal tegmental nucleus (right)	right	7402
+9	lh_mrt	mesencephalic reticular formation (left)	left	7303
+10	rh_mrt	mesencephalic reticular formation (right)	right	7403
+11	lh_pbc	parabrachial complex (left)	left	7304
+12	rh_pbc	parabrachial complex (right)	right	7404
+13	lh_pno	pontis oralis (i.e. pontine reticular formation) (left)	left	7305
+14	rh_pno	pontis oralis (i.e. pontine reticular formation) (right)	right	7405
+15	lh_ptg	pedunculotegmental nucleus (left)	left	7306
+16	rh_ptg	pedunculotegmental nucleus (right)	right	7406

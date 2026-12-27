@@ -1,0 +1,12 @@
+# AAN_Brainstem_v2p0_Color_LUT_FreeSurfer.txt (Dryad doi:10.5061/dryad.zw3r228d2, sha256 b6cc5d69748965de155bd68065ff9b0160083318d071d7ae301032eef7770b88), transcribed per nucleus in JoshuaDuq/planumatlas config/arousal-nuclei.yaml
+nucleus,code_left_or_midline,code_right,R,G,B
+dorsal raphe,7201,NA,121,255,250
+median raphe,7202,NA,0,255,0
+periaqueductal grey,7203,NA,153,153,255
+ventral tegmental area,7204,NA,255,0,255
+locus coeruleus,7301,7401,0,0,255
+laterodorsal tegmental nucleus,7302,7402,255,127,0
+mesencephalic reticular formation,7303,7403,255,0,0
+parabrachial complex,7304,7404,255,255,0
+pontis oralis,7305,7405,0,127,255
+pedunculotegmental nucleus,7306,7406,127,0,255
